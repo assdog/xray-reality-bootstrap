@@ -6,3 +6,5 @@ bash curl -fsSL https://github.com/assdog/xray-reality-bootstrap/blob/main/insta
 
 也可以安装时指定SNI
 bash curl -fsSL https://github.com/assdog/xray-reality-bootstrap/blob/main/install-xray-reality.sh | sudo SNI=www.cloudflare.com bash
+以此类推
+port
